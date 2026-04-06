@@ -10,7 +10,7 @@ from test_scripts._common import load_runtime
 
 
 def build_parser() -> argparse.ArgumentParser:
-    parser = argparse.ArgumentParser(description="Verify GLM-OCR SDK and endpoint availability.")
+    parser = argparse.ArgumentParser(description="Verify OCR SDK and endpoint availability.")
     parser.add_argument("--config", default="config.yaml")
     return parser
 
@@ -36,7 +36,7 @@ def main() -> int:
     models = [str(model.get("name", "")) for model in data.get("models", []) if model.get("name")]
     logging.info("available models: %s", models)
 
-    logging.info("checking GLM-OCR SDK import")
+    logging.info("checking OCR SDK import")
     from docling_glm_ocr import GlmOcrRemoteOptions
 
     opts = GlmOcrRemoteOptions(

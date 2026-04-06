@@ -18,7 +18,7 @@ timeout_seconds: 120
 
 # Extraction and watcher settings.
 extraction_backend: pypdf
-ocr_model_name: glm-ocr
+ocr_model_name: glm-ocr:latest
 ocr_api_url: http://localhost:11434/v1/chat/completions
 ocr_timeout_seconds: 600
 ocr_scale: 1.75

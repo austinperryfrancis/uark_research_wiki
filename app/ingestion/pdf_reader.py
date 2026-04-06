@@ -105,6 +105,18 @@ class GlmOcrSdkExtractor:
         return ExtractionResult(text="\n\n".join(chunks).strip(), extractor=self.name)
 
 
+class DeepseekOcrSdkExtractor(GlmOcrSdkExtractor):
+    """Use the docling-glm-ocr SDK against a DeepSeek OCR-compatible endpoint."""
+
+    name = "deepseek-ocr-sdk"
+
+    def extract(self, pdf_path: Path) -> ExtractionResult:
+        self.logger.info("verifying DeepSeek OCR SDK configuration")
+        self.logger.info("OCR api_url=%s model=%s", self.api_url, self.model_name)
+        self.logger.info("opening PDF %s with docling-deepseek-ocr", pdf_path)
+        return super().extract(pdf_path)
+
+
 def build_pdf_extractor(
     backend: str,
     ocr_api_url: str,
@@ -114,8 +126,18 @@ def build_pdf_extractor(
     ocr_max_concurrent_requests: int = 1,
     ocr_page_batch_size: int = 8,
 ) -> PdfTextExtractor | GlmOcrSdkExtractor:
-    if backend.lower() == "glm_ocr":
+    backend_name = backend.lower().strip()
+    if backend_name == "glm_ocr":
         return GlmOcrSdkExtractor(
+            api_url=ocr_api_url,
+            model_name=ocr_model_name,
+            timeout_seconds=ocr_timeout_seconds,
+            scale=ocr_scale,
+            max_concurrent_requests=ocr_max_concurrent_requests,
+            page_batch_size=ocr_page_batch_size,
+        )
+    if backend_name == "deepseek_ocr":
+        return DeepseekOcrSdkExtractor(
             api_url=ocr_api_url,
             model_name=ocr_model_name,
             timeout_seconds=ocr_timeout_seconds,

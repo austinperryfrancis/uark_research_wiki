@@ -4,7 +4,7 @@ Local-first academic literature wiki for finance research papers, designed for O
 
 ## What it does
 
-This project ingests PDFs through a watched inbox or the CLI, converts them to Markdown with GLM-OCR when enabled, runs a staged analysis pipeline, and writes deterministic literature notes into an Obsidian vault. It also maintains a local SQLite index and generates hub notes plus Obsidian Bases files.
+This project ingests PDFs through a watched inbox or the CLI, converts them to Markdown with OCR when enabled, runs a staged analysis pipeline, and writes deterministic literature notes into an Obsidian vault. It also maintains a local SQLite index and generates hub notes plus Obsidian Bases files.
 
 ## Architecture
 
@@ -27,7 +27,7 @@ pip install -e .
 
 3. Copy `config.example.yaml` to `config.yaml` and edit paths plus provider settings.
 4. Point `vault_path` at your Obsidian vault folder.
-5. If you want OCR-backed PDF conversion, run Ollama locally with `glm-ocr` available.
+5. If you want OCR-backed PDF conversion, run Ollama locally with `glm-ocr:latest` or `deepseek-ocr` available.
 
 ## Local vs OpenRouter
 
@@ -45,6 +45,8 @@ Set `base_url`, `api_key`, `model_name`, `temperature`, `max_tokens`, and `timeo
 ## PDF to Markdown
 
 When `extraction_backend: glm_ocr`, the pipeline uses the `docling-glm-ocr` SDK. Docling handles page rendering and OCR orchestration, while GLM-OCR is called through an OpenAI-compatible `chat/completions` endpoint such as Ollama's `http://localhost:11434/v1/chat/completions`. The extracted Markdown is then used for metadata extraction and final paper analysis.
+
+When `extraction_backend: deepseek_ocr`, the same Docling OCR path is used but the configured `ocr_model_name` should point at your DeepSeek OCR model on Ollama.
 
 ## Obsidian output
 
@@ -100,7 +102,7 @@ python run_test.py --pdf "C:\Users\apf006\Documents\Paper Wiki\incoming\your-pap
 
 ## Known limitations
 
-- GLM-OCR depends on Ollama and a compatible `chat/completions` endpoint being available locally.
+- GLM-OCR and DeepSeek OCR depend on Ollama and a compatible `chat/completions` endpoint being available locally.
 - Metadata and analysis quality still depends on the configured model and prompt quality.
 - The Bases files are generated from a stable subset of Obsidian's syntax to keep them maintainable.
 

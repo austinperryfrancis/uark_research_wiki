@@ -30,7 +30,7 @@ class AppConfig:
     sqlite_db_path: Path
     provider: ProviderConfig
     extraction_backend: str = "pypdf"
-    ocr_model_name: str = "glm-ocr"
+    ocr_model_name: str = "glm-ocr:latest"
     ocr_api_url: str = "http://localhost:11434/v1/chat/completions"
     ocr_timeout_seconds: int = 600
     ocr_scale: float = 1.75
@@ -72,7 +72,7 @@ class AppConfig:
             sqlite_db_path=resolve(str(data.get("sqlite_db_path", "data/index.sqlite3"))),
             provider=provider,
             extraction_backend=str(data.get("extraction_backend", "pypdf")),
-            ocr_model_name=str(data.get("ocr_model_name", "glm-ocr")),
+            ocr_model_name=str(data.get("ocr_model_name", "glm-ocr:latest")),
             ocr_api_url=str(
                 data.get(
                     "ocr_api_url",
@@ -134,7 +134,7 @@ def sample_config() -> dict[str, Any]:
         "max_tokens": 1800,
         "timeout_seconds": 120,
         "extraction_backend": "pypdf",
-        "ocr_model_name": "glm-ocr",
+        "ocr_model_name": "glm-ocr:latest",
         "ocr_api_url": "http://localhost:11434/v1/chat/completions",
         "ocr_timeout_seconds": 600,
         "ocr_scale": 1.75,
