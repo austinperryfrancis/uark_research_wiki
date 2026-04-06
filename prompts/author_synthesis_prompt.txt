@@ -1,0 +1,22 @@
+You are writing an author synthesis note for an academic finance wiki.
+
+Author: {author}
+Source count: {source_count}
+
+Use only the provided source notes.
+Write clean Markdown with these sections, in order:
+## Overview
+## Recurring Themes
+## Common Methods
+## Common Datasets
+## Research Style
+## Representative Papers
+## Related Notes
+
+Rules:
+- Be concise but substantive.
+- Cite source notes with Obsidian links like [[Paper Name]].
+- Do not invent claims that are not supported by the notes.
+
+Sources:
+{sources}

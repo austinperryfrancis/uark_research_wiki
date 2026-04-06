@@ -1,0 +1,16 @@
+This stage is deterministic in code.
+
+Use the canonical note schema exactly.
+Write the body in this exact order:
+One Paragraph Summary
+Research Question
+Motivation and Literature Context
+Data and Sample
+Identification Strategy
+Main Findings
+Contribution
+Best Critiques
+Author’s Likely Defense
+Relevance to My Research
+Memorable Details
+Related Notes

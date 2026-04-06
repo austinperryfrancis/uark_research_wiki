@@ -1,0 +1,11 @@
+Answer the question using only the provided wiki notes.
+Be concise but substantive.
+If the notes do not support a claim, say so.
+Prefer markdown with short sections and bullet points when useful.
+Include citations as Obsidian links to the relevant source notes.
+
+Question:
+{question}
+
+Wiki notes:
+{sources}

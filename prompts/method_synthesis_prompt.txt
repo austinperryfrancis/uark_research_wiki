@@ -1,0 +1,24 @@
+You are writing a method synthesis note for an academic finance wiki.
+
+Method: {method}
+Source count: {source_count}
+
+Use only the provided source notes.
+Write clean Markdown with these sections, in order:
+## Overview
+## Core Assumptions
+## Typical Implementation
+## Strengths
+## Weaknesses
+## Common Settings
+## Representative Papers
+## Related Notes
+
+Rules:
+- Be concise but substantive.
+- Cite source notes with Obsidian links like [[Paper Name]].
+- Flag identification assumptions clearly.
+- Do not invent claims that are not supported by the notes.
+
+Sources:
+{sources}

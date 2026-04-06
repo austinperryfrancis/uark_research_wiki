@@ -1,0 +1,31 @@
+# Paths are relative to the project root unless you use absolute paths.
+vault_path: vault
+incoming_path: incoming
+processing_path: processing
+processed_path: processed
+failed_path: failed
+logs_path: logs
+sqlite_db_path: data/index.sqlite3
+
+# Provider settings.
+provider_type: local
+base_url: http://localhost:8000/v1
+api_key: ""
+model_name: gpt-4.1-mini
+temperature: 0.2
+max_tokens: 1800
+timeout_seconds: 120
+
+# Extraction and watcher settings.
+extraction_backend: pypdf
+ocr_model_name: glm-ocr
+ocr_api_url: http://localhost:11434/v1/chat/completions
+ocr_timeout_seconds: 600
+ocr_scale: 1.75
+ocr_max_concurrent_requests: 1
+ocr_page_batch_size: 8
+watcher_poll_interval: 2.0
+file_stable_seconds: 4.0
+default_output_folder: 00 Inbox
+bases_output_folder: 08 Bases
+log_level: INFO

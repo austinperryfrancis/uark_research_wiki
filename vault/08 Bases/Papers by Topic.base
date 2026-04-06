@@ -1,0 +1,20 @@
+filters:
+  - 'file.ext == "md"'
+  - 'topic != "unknown"'
+views:
+  - type: table
+    name: 'Papers by Topic'
+    groupBy:
+      property: topic
+      direction: DESC
+    order:
+      - file.name
+properties:
+  title:
+    displayName: Title
+  year:
+    displayName: Year
+  topic:
+    displayName: Topic
+  identification:
+    displayName: Identification

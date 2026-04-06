@@ -1,0 +1,29 @@
+# Python caches and packaging artifacts
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+paper_wiki.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Runtime data and generated artifacts
+data/
+logs/
+incoming/
+processing/
+processed/
+failed/
+test_scripts/artifacts/
+test_scripts/input/
+*.pdf
+
+# Local config and OS noise
+config.yaml
+.DS_Store
+Thumbs.db

@@ -1,0 +1,20 @@
+filters:
+  - 'file.ext == "md"'
+  - 'data != "unknown"'
+views:
+  - type: table
+    name: 'Papers by Dataset'
+    groupBy:
+      property: data
+      direction: DESC
+    order:
+      - file.name
+properties:
+  title:
+    displayName: Title
+  year:
+    displayName: Year
+  topic:
+    displayName: Topic
+  identification:
+    displayName: Identification

@@ -1,0 +1,17 @@
+filters:
+  - 'file.ext == "md"'
+  - 'file.folder != "99 Templates"'
+views:
+  - type: table
+    name: 'All Papers'
+    order:
+      - file.name
+properties:
+  title:
+    displayName: Title
+  year:
+    displayName: Year
+  topic:
+    displayName: Topic
+  identification:
+    displayName: Identification

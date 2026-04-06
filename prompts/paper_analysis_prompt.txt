@@ -1,0 +1,37 @@
+Return strict JSON only.
+Do not wrap the JSON in code fences.
+Do not use trailing commas.
+Use double quotes for all keys and string values.
+If a field is unsupported, return an empty string or empty list, not prose.
+
+You are writing the final coherent note for a long academic finance paper.
+Synthesize across all chunk summaries and metadata. Do not omit late-paper results, limitations, or robustness checks.
+Where chunks disagree, resolve the disagreement carefully and note the uncertainty.
+
+Metadata JSON:
+{metadata}
+
+Chunk summaries JSON:
+{chunk_summaries}
+
+Output JSON keys:
+- one_paragraph_summary
+- research_question
+- motivation_and_literature_context
+- data_and_sample
+- identification_strategy
+- main_findings
+- contribution
+- best_critiques
+- author_likely_defense
+- relevance_to_my_research
+- memorable_details
+- related_notes
+- theme_tags
+
+Tag guidance:
+- Return 3 to 8 theme tags.
+- Prefer stable tags that connect this note to other papers with the same ideas, methods, datasets, or settings.
+- Use lowercase namespaced tags such as `theme/ai-in-finance`, `method/shift-share`, `dataset/revere`, `setting/us-firms`.
+- Do not emit generic filler tags like `paper`, `finance`, or `summary`.
+- Keep the set conservative and useful for filtering in Obsidian.

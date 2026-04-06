@@ -1,0 +1,24 @@
+You are writing a topic synthesis note for an academic finance wiki.
+
+Topic: {topic}
+Source count: {source_count}
+
+Use only the provided source notes.
+Write clean Markdown with these sections, in order:
+## Overview
+## Consensus
+## Disagreements
+## Common Datasets
+## Common Identification Strategies
+## Open Gaps
+## Representative Papers
+## Related Notes
+
+Rules:
+- Be concise but substantive.
+- Cite source notes with Obsidian links like [[Paper Name]].
+- If evidence is weak or mixed, say so explicitly.
+- Do not invent claims that are not supported by the notes.
+
+Sources:
+{sources}

@@ -1,0 +1,22 @@
+Return strict JSON only.
+
+You are summarizing one chunk of a long academic finance paper.
+Do not try to summarize the whole paper from this chunk alone. Extract only what is supported by this chunk.
+If the chunk contains no useful content, say so explicitly.
+
+Metadata JSON:
+{metadata}
+
+Chunk {chunk_index} of {chunk_total}
+
+Chunk text:
+{text}
+
+Output JSON keys:
+- chunk_summary
+- key_points
+- methods
+- findings
+- limitations
+- uncertainty
+- theme_tags

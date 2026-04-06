@@ -1,0 +1,17 @@
+filters:
+  - 'file.ext == "md"'
+  - 'relevance_to_me != "unknown"'
+views:
+  - type: table
+    name: 'High Relevance Papers'
+    order:
+      - file.name
+properties:
+  title:
+    displayName: Title
+  year:
+    displayName: Year
+  topic:
+    displayName: Topic
+  identification:
+    displayName: Identification

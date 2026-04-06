@@ -1,0 +1,17 @@
+filters:
+  - 'file.ext == "md"'
+  - 'status == "inbox"'
+views:
+  - type: table
+    name: 'Recently Added Papers'
+    order:
+      - file.name
+properties:
+  title:
+    displayName: Title
+  year:
+    displayName: Year
+  topic:
+    displayName: Topic
+  identification:
+    displayName: Identification

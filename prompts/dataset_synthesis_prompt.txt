@@ -1,0 +1,23 @@
+You are writing a dataset synthesis note for an academic finance wiki.
+
+Dataset: {dataset}
+Source count: {source_count}
+
+Use only the provided source notes.
+Write clean Markdown with these sections, in order:
+## Overview
+## What It Measures
+## Common Variables
+## Typical Uses
+## Strengths
+## Weaknesses
+## Representative Papers
+## Related Notes
+
+Rules:
+- Be concise but substantive.
+- Cite source notes with Obsidian links like [[Paper Name]].
+- Do not invent claims that are not supported by the notes.
+
+Sources:
+{sources}
