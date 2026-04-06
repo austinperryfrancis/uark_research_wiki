@@ -13,14 +13,22 @@ venv/
 env/
 
 # Runtime data and generated artifacts
-data/
-logs/
-incoming/
-processing/
-processed/
-failed/
-test_scripts/artifacts/
-test_scripts/input/
+data/*
+logs/*
+incoming/*
+processing/*
+processed/*
+failed/*
+test_scripts/artifacts/*
+test_scripts/input/*
+!data/.gitkeep
+!logs/.gitkeep
+!incoming/.gitkeep
+!processing/.gitkeep
+!processed/.gitkeep
+!failed/.gitkeep
+!test_scripts/artifacts/.gitkeep
+!test_scripts/input/.gitkeep
 *.pdf
 
 # Local config and OS noise
